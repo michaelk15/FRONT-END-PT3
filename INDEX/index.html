@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ONG ALEGRIA - Início</title>
+
+  <!-- Fonte moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+  :root {
+    --cor-primaria: #ff914d;
+    --cor-primaria-escura: #cc743f;
+    --cor-secundaria: #f5c518;
+    --cor-header: rgba(0,0,0,0.85);
+    --cor-branca: #fff;
+    --cor-preta: #000;
+    --cor-cinza: #444;
+    --cor-cinza-clara: #ccc;
+    --fs-xxl: 2.4rem;
+    --fs-xl: 2rem;
+    --fs-lg: 1.5rem;
+    --fs-md: 1.1rem;
+    --fs-sm: 0.9rem;
+    --esp-1: 8px; --esp-2: 16px; --esp-3: 24px;
+    --esp-4: 32px; --esp-5: 48px; --esp-6: 64px;
+    --radius: 15px;
+    --shadow-1: 0 2px 6px rgba(0,0,0,.3);
+    --shadow-2: 0 4px 15px rgba(0,0,0,.2);
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #222;
+  }
+
+  /* ======== IMAGEM DE FUNDO ======== */
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-image: url('../IMAGEM/cachorros-4.jpg');
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    filter: brightness(0.6);
+    opacity: 0.9;
+    z-index: -1;
+  }
+
+  /* ======== CABEÇALHO ======== */
+  header {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+
+  /* ======== MENU ======== */
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+  }
+
+  nav a:hover {
+    color: #ff914d;
+  }
+
+  /* ======== MENU HAMBÚRGUER ======== */
+  .menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #fff;
+    position: absolute;
+    right: 20px;
+    top: 25px;
+  }
+
+  @media (max-width: 768px) {
+    nav {
+      display: none;
+      flex-direction: column;
+      background: var(--cor-header);
+      position: absolute;
+      top: 70px; left: 0;
+      width: 100%;
+      padding: 15px 0;
+    }
+    nav.active { display: flex; }
+    .menu-toggle { display: block; }
+    nav a {
+      margin: 12px 0;
+      font-size: 18px;
+    }
+  }
+
+  /* ======== CONTEÚDO CENTRAL ======== */
+  main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 120px 20px 50px;
+  }
+
+  .conteudo {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    box-shadow: var(--shadow-2);
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .conteudo h2 {
+    font-size: 28px;
+    color: #ff914d;
+    border-bottom: 2px solid #ff914d;
+    display: inline-block;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+  }
+
+  .conteudo p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222;
+  }
+
+  /* ======== IMAGENS INFERIORES ======== */
+  .imagens-inferiores {
+    position: relative;
+    width: 100%;
+    height: 250px;
+  }
+
+  .imagens-inferiores img {
+    position: absolute;
+    bottom: 10px;
+    width: 430px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    transform-origin: center bottom;
+  }
+
+  /* Central fixa */
+  .imagens-inferiores .centro {
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none; /* não reage ao hover */
+  }
+
+  /* Laterais animam */
+  .imagens-inferiores .esquerda { left: 30px; }
+  .imagens-inferiores .direita { right: 40px; }
+
+  .imagens-inferiores .esquerda:hover,
+  .imagens-inferiores .direita:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  }
+
+  /* ======== RODAPÉ ======== */
+  footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    margin-top: auto;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.3);
+  }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>ONG ALEGRIA</h1>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    
+<nav>
+  <a href="../INDEX/index.html">Início</a>
+  <a href="../PROJETO/projeto.html">Projeto</a>
+  <a href="../CADASTRO/cadastro.html">Cadastro</a>
+</nav>
+
+
+
+    </nav>
+  </header>
+
+  <main>
+    <div class="conteudo">
+      <h2>Apresentação</h2>
+      <p>
+        A Ong Alegria é uma organização sem fins lucrativos dedicada a ajudar cães em situação de rua,
+        oferecendo cuidados, abrigo e buscando lares amorosos para eles.
+      </p>
+    </div>
+  </main>
+
+  <div class="imagens-inferiores">
+    <img src="../IMAGEM/imagensdog3 (4).webp" alt="Cão feliz à esquerda" class="esquerda">
+    <img src="../IMAGEM/imagensdog3 (5).webp" alt="Cão feliz no centro" class="centro">
+    <img src="../IMAGEM/imagensdog3 (3).webp" alt="Cão feliz à direita" class="direita">
+  </div>
+
+  <footer>
+    <p>Email: ongalegria@ong.com.br | Telefone: (62) 99999-9999 | Endereço: Rua do Mato, nº 201 - Goiânia, GO</p>
+    &copy; 2025 ONG ALEGRIA
+  </footer>
+
+  <script src="../JAVA/menu.js"></script>
+</body>
+</html>
+
