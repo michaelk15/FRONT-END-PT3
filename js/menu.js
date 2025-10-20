@@ -1,6 +1,6 @@
 // ======== MENU  INTERATIVO ========
 
-// Seleciona o botão e o menu
+//   botão e o menu
 const menuToggle = document.getElementById("menu-toggle");
 const nav = document.querySelector("nav");
 
@@ -16,7 +16,7 @@ menuToggle.addEventListener("click", () => {
 const formDoador = document.querySelector('form[aria-label="Formulário de doador"]');
 const formVoluntario = document.querySelector('form[aria-label="Formulário de voluntário"]');
 
-// Função para validar os campos de um formulário
+//  para validar os campos de um formulário
 function validarFormulario(form) {
   const inputs = form.querySelectorAll('input[required]');
   let valido = true;
@@ -35,7 +35,7 @@ function validarFormulario(form) {
   return valido;
 }
 
-// Função para mostrar mensagens ao usuário
+// Função   mensagens ao usuário
 function exibirMensagem(texto, tipo = "sucesso") {
   const msg = document.createElement("div");
   msg.textContent = texto;
@@ -74,7 +74,7 @@ estilo.textContent = `
 `;
 document.head.appendChild(estilo);
 
-// ======== Eventos ========
+
 
 // Cadastro de doador
 formDoador.addEventListener("submit", (e) => {

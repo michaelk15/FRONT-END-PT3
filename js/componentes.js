@@ -11,7 +11,7 @@ function mostrarAlerta(mensagem, tipo = "info") {
   setTimeout(() => alerta.remove(), 3500);
 }
 
-// ======== ESTILOS INLINE  ========
+// ======== ESTILOS   ========
 const estilo = document.createElement("style");
 estilo.textContent = `
   .alerta {
